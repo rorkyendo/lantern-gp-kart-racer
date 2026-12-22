@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern GP — 4 Tracks, 8 Karts, 6 Items, 3 Laps</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14101f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+  #wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas#game { width: 100%; height: 100%; display: block; background: #241a3d; }
+  #hint { position: absolute; left: 0; right: 0; bottom: 4px; text-align: center; color: rgba(255,255,255,.55);
+          font-size: 12px; letter-spacing: .04em; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Arrows / WASD drive &nbsp;·&nbsp; SHIFT drift &nbsp;·&nbsp; SPACE use item &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
